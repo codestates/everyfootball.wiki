@@ -20,7 +20,7 @@
 </div>
 </details>
 <details>
-<summary>호중</summary>
+<summary>강호중</summary>
 <div markdown="1">
 - [깃헙주소](http://academy.dream-coding.com/)
 - Position: Front-End
