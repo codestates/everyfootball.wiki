@@ -11,7 +11,8 @@
 </details>
 <details>
 <summary>정윤혁</summary>
-<div markdown="2">
+<div markdown="1">
+
 - [깃헙주소](http://academy.dream-coding.com/)
 - Position: Front-End
 - Stack
@@ -21,7 +22,8 @@
 </details>
 <details>
 <summary>강호중</summary>
-<div markdown="3">
+<div markdown="1">
+
 - [깃헙주소](http://academy.dream-coding.com/)
 - Position: Front-End
 - Stack
@@ -30,7 +32,8 @@
 </details>
 <details>
 <summary>진하영</summary>
-<div markdown="4">
+<div markdown="1">
+
 - [깃헙주소](http://academy.dream-coding.com/)
 - Position: Front-End
 - Stack
