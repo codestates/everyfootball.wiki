@@ -7,7 +7,7 @@
 
 ## 메인페이지
 ![Screenshot from 2022-03-01 08-16-07](https://user-images.githubusercontent.com/13508988/156105280-148713b7-a3c8-4b6b-baa6-1114e7088d94.png)
-지
+
 
 ## 매치 상세 UI
 ![Screenshot from 2022-03-01 08-15-58](https://user-images.githubusercontent.com/13508988/156105339-17693217-f6ac-4fdb-a54a-4aea09ba8a4a.png)
