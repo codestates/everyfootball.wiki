@@ -14,5 +14,3 @@
 * [Flow Chart](https://github.com/codestates/im36project10/wiki/Flow-Chart)
 
 #### [기술 레퍼런스](https://github.com/codestates/im36project10/wiki/%EA%B8%B0%EC%88%A0-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4)
-
-#### [SideBar Guide Reference](https://github.com/codestates/im36project10/wiki/%EA%B8%B0%EC%88%A0-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4)
