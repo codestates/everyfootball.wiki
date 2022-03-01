@@ -1,4 +1,4 @@
-#### [홈](https://github.com/codestates/im36project10/wiki/%ED%99%88)
+#### [홈](https://github.com/codestates/im36project10/wiki)
 
 #### 팀
 * [Worklog](https://github.com/codestates/im36project10/wiki/Worklog)
