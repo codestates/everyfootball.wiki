@@ -1,2 +1,3 @@
 # DB Schema
-![image description](https://media.discordapp.net/attachments/947685049682247701/948029047248658442/football.png?width=609&height=469)
+![football (1)](https://user-images.githubusercontent.com/91925895/157019362-f834a05f-ffa1-4720-b3fd-3c817906a425.png)
+
