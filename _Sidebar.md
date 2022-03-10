@@ -2,7 +2,7 @@
 
 #### 팀
 * [Worklog](https://github.com/codestates/im36project10/wiki/Worklog)
-* [TeamRule](https://github.com/codestates/im36project10/wiki/Team-Rule)
+* [TeamRule](https://github.com/codestates/everyfootball/wiki/Team-Rule)
 
 #### 기획
 * [Requirements](https://github.com/codestates/im36project10/wiki/Requirements)
