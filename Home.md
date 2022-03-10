@@ -1,7 +1,7 @@
 # 프로젝트 소개
 
 ## LOGO
-![image description](https://user-images.githubusercontent.com/61736137/102153953-b2881000-3ebb-11eb-9581-7026bc8e169e.jpg)
+![image](https://user-images.githubusercontent.com/13508988/157678257-e77ed14e-3ca2-491a-9d46-62944d012bb0.png)
 
 
 ## 풋살 한판 하고싶어 친구들에게 연락해보지만 다들 약속있고 귀찮아하고...
