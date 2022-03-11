@@ -1,3 +1,5 @@
+# Client-Side flow chart [STATIC]
+
 <details>
 <summary>로그인/로그아웃 회원가입</summary>
 <div markdown="1">
