@@ -4,11 +4,12 @@
 <summary>메인페이지</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/ghwnd6448/post/f6941f13-6839-4056-97c2-d81a4f8ec131/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80.gif)
+![](https://images.velog.io/images/ghwnd6448/post/43bedd30-9ca3-4e97-90ce-9f6d42f40636/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%802.gif)
 </div>
 </details>
 
 <details>
+
 <summary>로그인/로그아웃</summary>
 <div markdown="1">
 
@@ -31,7 +32,7 @@
 <summary>매치신청</summary>
 <div markdown="1">
 
-![](https://images.velog.io/images/ghwnd6448/post/6b23d6b8-b5e0-4f97-b7f5-7c9dcf21a4b0/%EB%A7%A4%EC%B9%98%EC%8B%A0%EC%B2%AD%EC%B7%A8%EC%86%8C.gif)
+![](https://images.velog.io/images/ghwnd6448/post/f97b787d-760c-4ff4-a699-f6933e754624/%EB%A7%A4%EC%B9%98%EC%8B%A0%EC%B2%AD2.gif)
 </div>
 </details>
 
