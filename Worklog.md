@@ -30,13 +30,3 @@
 - Contributions
 </div>
 </details>
-<details>
-<summary>진하영</summary>
-<div markdown="1">
-
-- [깃헙주소](http://academy.dream-coding.com/)
-- Position: Front-End
-- Stack
-- Contributions
-</div>
-</details>
