@@ -8,7 +8,6 @@
 * [Requirements](https://github.com/codestates/everyfootball/wiki/Requirements)
 * [DB schema](https://github.com/codestates/everyfootball/wiki/DB-schema)
 * [Wireframe](https://github.com/codestates/everyfootball/wiki/Wireframe)
-* [UI Design](https://github.com/codestates/everyfootball/wiki/UI-Design)
 * [Final App View](https://github.com/codestates/everyfootball/wiki/Final-App-View)
 * [API Document](https://github.com/codestates/everyfootball/wiki/API-Document)
 * [Stack](https://github.com/codestates/everyfootball/wiki/Stack)
