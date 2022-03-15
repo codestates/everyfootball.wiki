@@ -3,7 +3,7 @@
 <div markdown="1">
 
 - [깃헙주소](https://github.com/EuilimChoi)
-- Position: Back-End
+- Position: Back-End, Team Leader
 - Stack : `html`,`css`,`javascript`,`nodejs`, `express`, `squelize`,`mysql`,`axios`,`react`,`jwt`, `aws`,
 - Contributions
   - basic
