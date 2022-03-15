@@ -40,7 +40,7 @@
 <summary>강호중</summary>
 <div markdown="1">
 
-- [깃헙주소](http://academy.dream-coding.com/)
+- [깃헙주소](https://github.com/rkdghwnd)
 - Position: Front-End
 - Stack : `html`,`css`,`javascript`,`nodejs`, `express`, `squelize`,`mysql`,`axios`,`react`,`jwt`, `aws`,
 - Contributions
