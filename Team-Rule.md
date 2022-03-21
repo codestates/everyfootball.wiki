@@ -11,7 +11,11 @@
 
 - 예시
 ```
-Feat: Add get data api function
+Feat: 어떤 기능 구현함.
+Update: 뭘 삭제했습니다. 
+Fix: 무슨 이슈를 고침.
+Chore: (이상을 제외한 자잘한 커밋)
+
 !BREAKING CHANGE: change API arguments
 ```
 
